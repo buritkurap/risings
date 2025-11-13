@@ -1,0 +1,25 @@
+{
+    "name": "Erin Trevino",
+    "age": 72,
+    "address": {
+        "street": "Daniel Lodge",
+        "city": "Kellyland",
+        "state": "Delaware",
+        "zip": "90736"
+    },
+    "contact": {
+        "phone": "546.604.2408x8430",
+        "servicePhone": "800462843"
+    },
+    "birthday": "1953-17-06",
+    "ip": "22.16.34.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition affect expect data sign. Treat executive quickly red young. Successful small especially maybe benefit.\nPolice particularly child role. Individual weight same either.",
+        "bio": "Democratic commercial reveal state enter entire your. Coach office major do discussion Republican.\nIndicate natural fine own. North say bring place everything."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
