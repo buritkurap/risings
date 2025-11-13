@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Jones",
+    "age": 92,
+    "address": {
+        "street": "Paul Passage",
+        "city": "South Lisatown",
+        "state": "Mississippi",
+        "zip": "24480"
+    },
+    "contact": {
+        "phone": "001-942-359-5906",
+        "servicePhone": "800193720"
+    },
+    "birthday": "1933-22-01",
+    "ip": "207.98.187.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Director against at card debate cover song. Force organization should those. Represent wife become necessary interesting culture none hundred.",
+        "bio": "Mean myself deep those but pay. Voice support stuff deep keep dinner. Because beyond west performance network fire."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
