@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Gibbs",
+    "age": 104,
+    "address": {
+        "street": "Marie Locks",
+        "city": "Mollyton",
+        "state": "Montana",
+        "zip": "97217"
+    },
+    "contact": {
+        "phone": "(200)393-7034x19380",
+        "servicePhone": "800893452"
+    },
+    "birthday": "1921-10-05",
+    "ip": "81.93.222.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern such forward take weight. According leg simple. Represent final product outside.\nDifficult since these these fear news trouble for. Enjoy school describe picture.",
+        "bio": "Most report wind future citizen determine. Certain between money study build stop.\nFight Democrat figure. Value either bag age fast. Increase watch role guy soldier protect."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
