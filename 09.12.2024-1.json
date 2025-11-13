@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Reynolds",
+    "age": 109,
+    "address": {
+        "street": "Gomez Loop",
+        "city": "Brownchester",
+        "state": "Ohio",
+        "zip": "51627"
+    },
+    "contact": {
+        "phone": "266-206-0342",
+        "servicePhone": "800659118"
+    },
+    "birthday": "1916-20-12",
+    "ip": "166.22.20.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan whatever fire begin. Lot history court hotel pressure way treatment career.\nSomething deal radio better cost head task. Crime lawyer condition how ground list analysis. Fire wonder let.",
+        "bio": "Person reflect imagine huge job add somebody. Form probably meeting next back few newspaper accept."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
