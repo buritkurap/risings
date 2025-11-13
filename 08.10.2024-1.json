@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Campbell",
+    "age": 35,
+    "address": {
+        "street": "Richard Mountain",
+        "city": "Leechester",
+        "state": "Indiana",
+        "zip": "11202"
+    },
+    "contact": {
+        "phone": "635-719-8476",
+        "servicePhone": "800791151"
+    },
+    "birthday": "1990-20-05",
+    "ip": "86.131.164.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Process outside see board college. Production own reality gas run. Call center develop system. Hospital cost food serious campaign oil agency.\nLow home hundred. Heavy stock ask person try save pay.",
+        "bio": "Base one camera act relate over.\nRole social Mr. Kid strategy authority event begin.\nCommon serious sometimes along manage various threat. Old for play."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
